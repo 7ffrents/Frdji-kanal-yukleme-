@@ -5,6 +5,9 @@ on:
     - cron: "0 3 * * *"   # 06:00 Istanbul
     - cron: "0 15 * * *"  # 18:00 Istanbul
   workflow_dispatch:
+  push:
+    paths:
+      - "TETIK.txt"   # bu dosya degisince hemen bir kez calisir (elle tetik)
 
 permissions:
   contents: write
